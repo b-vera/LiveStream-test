@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Livestream - Login</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>🎬 Livestream</h1>
+      </div>
+      <div class="auth-body">
+        <div class="error-message"></div>
+        <form id="loginForm">
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="tu@email.com"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Contraseña</label>
+            <input
+              type="password"
+              id="password"
+              class="form-control"
+              placeholder="Contraseña"
+            />
+          </div>
+          <button type="submit" id="loginBtn" class="btn-auth">
+            Iniciar Sesión
+          </button>
+        </form>
+        <div class="auth-link">
+          ¿No tienes cuenta? <a href="signup.html">Crear cuenta</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

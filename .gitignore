@@ -1,0 +1,4 @@
+backend/users.db
+backend/segments/*.ts
+.env
+.DS_Store

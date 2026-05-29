@@ -1,0 +1,30 @@
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_PATH=/app/users.db
+      - JWT_SECRET=${JWT_SECRET}
+    volumes:
+      - ./backend/users.db:/app/users.db
+    networks:
+      - livestream-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - livestream-net
+
+networks:
+  livestream-net:
+    driver: bridge

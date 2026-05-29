@@ -1,0 +1,245 @@
+/* VARIABLES Y CONFIGURACIÓN GLOBAL */
+
+:root {
+  --primary-color: #ff155b;
+  --primary-gradient: linear-gradient(90deg, #ff155b 25%, #ff7c44 70%);
+  --bg-dark: #0c0d0f;
+  --bg-input: rgba(60, 60, 60, 0.8);
+  --text-light: #f1f2f4;
+  --text-muted: #b0b0b0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg-dark);
+}
+
+/* AUTENTICACIÓN (LOGIN/SIGNUP) */
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  box-shadow:
+    0 0 40px rgba(255, 21, 91, 0.3),
+    0 0 60px rgba(255, 124, 68, 0.2);
+  border-radius: 10px;
+  background: var(--primary-gradient);
+  padding: 4px;
+}
+
+.auth-header {
+  background: var(--bg-dark);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+}
+
+.auth-header h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: bold;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.auth-body {
+  padding: 30px;
+  background: var(--bg-dark);
+  border-radius: 0 0 8px 8px;
+}
+
+.auth-body h5 {
+  text-align: center;
+  color: var(--text-light);
+}
+
+/* FORMULARIOS */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-weight: 500;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+
+.form-control {
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 15px;
+  font-size: 14px;
+  background: var(--bg-input);
+  color: var(--text-light);
+}
+
+.form-control::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(255, 21, 91, 0.25);
+  outline: none;
+  background: var(--bg-input);
+  color: var(--text-light);
+}
+
+/* BOTONES */
+
+.btn-auth {
+  width: 100%;
+  padding: 10px;
+  font-weight: 600;
+  background: var(--primary-gradient);
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    opacity 0.2s;
+}
+
+.btn-auth:hover:not(:disabled) {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.btn-auth:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.logout-btn:hover {
+  opacity: 0.8;
+}
+
+/* ENLACES */
+
+.auth-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.auth-link a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* MENSAJES Y NOTIFICACIONES */
+
+.error-message {
+  display: none;
+  color: #dc3545;
+  font-size: 14px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8d7da;
+  border-radius: 5px;
+  border: 1px solid #f5c6cb;
+}
+
+.success-message {
+  display: none;
+  color: #155724;
+  font-size: 14px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #d4edda;
+  border-radius: 5px;
+  border: 1px solid #c3e6cb;
+}
+
+.error-box {
+  display: none;
+  color: #dc3545;
+  font-size: 14px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8d7da;
+  border-radius: 5px;
+  border: 1px solid #f5c6cb;
+}
+
+.loading {
+  display: none;
+}
+
+.loading-spinner {
+  display: none;
+  text-align: center;
+  color: var(--text-light);
+  padding: 40px;
+}
+
+/* PLAYER (LIVESTREAM) */
+
+.player-card {
+  width: 100%;
+  max-width: 1000px;
+  box-shadow:
+    0 0 40px rgba(255, 21, 91, 0.3),
+    0 0 60px rgba(255, 124, 68, 0.2);
+  border-radius: 10px;
+  background: var(--primary-gradient);
+  padding: 4px;
+}
+
+.player-body {
+  padding: 30px;
+  background: var(--bg-dark);
+  border-radius: 0 0 8px 8px;
+}
+
+.player-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.player-header-top h1 {
+  margin: 0;
+  font-size: 24px;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+#videoPlayer {
+  width: 100%;
+  height: auto;
+  background: #000;
+  border-radius: 8px;
+}
